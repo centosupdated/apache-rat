@@ -3,7 +3,7 @@
 
 Name:           apache-rat
 Version:        0.8
-Release:        12%{?dist}
+Release:        13%{?dist}
 Summary:        Apache Release Audit Tool (RAT)
 
 Group:          Development/Libraries
@@ -131,6 +131,9 @@ echo "apache-rat/rat-core apache-rat/rat-tasks" > $RPM_BUILD_ROOT%{_sysconfdir}/
 
 
 %changelog
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 0.8-13
+- Mass rebuild 2013-12-27
+
 * Tue Aug 27 2013 Michal Srb <msrb@redhat.com> - 0.8-12
 - Migrate away from mvn-rpmbuild (Resolves: #997517)
 
